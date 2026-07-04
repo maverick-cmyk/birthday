@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Happy 18th Birthday, My Love</title>
+    <meta
+      name="description"
+      content="A cinematic birthday website dedicated to the love of my life"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.0/dist/lenis.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  </head>
+  <body>
+    <canvas id="stars-canvas"></canvas>
+    <div class="ambient glow-one"></div>
+    <div class="ambient glow-two"></div>
+    <div class="cursor-glow"></div>
+    <div class="progress-bar"></div>
+
+    <button id="music-toggle" class="music-toggle">Play Soft Music</button>
+
+    <main>
+      <section class="hero section">
+        <div class="hero-content">
+          <p class="eyebrow">For the girl who makes every galaxy feel gentler</p>
+          <h1>Happy 18th Birthday <span class="heart-mark">❤️</span></h1>
+          <h2>My Beautiful Princess</h2>
+          <p class="hero-quote">
+            Distance may separate our hands...<br />
+            but never our hearts.
+          </p>
+          <p class="hero-subtext">Every star tonight carries a wish for you.</p>
+          <div class="hero-actions">
+            <a href="#letter" class="primary-btn">Begin Our Journey</a>
+          </div>
+        </div>
+        <div class="floating-lantern lantern-one"></div>
+        <div class="floating-lantern lantern-two"></div>
+        <div class="floating-lantern lantern-three"></div>
+        <div class="moon"></div>
+      </section>
+
+      <section class="section story-section">
+        <div class="section-heading">
+          <p class="eyebrow">A love story written across the stars</p>
+          <h3>Our hearts have always known the way home.</h3>
+        </div>
+        <div class="story-orbit">
+          <div class="orbit-ring ring-one"></div>
+          <div class="orbit-ring ring-two"></div>
+          <div class="orbit-ring ring-three"></div>
+          <div class="center-heart"></div>
+        </div>
+      </section>
+
+      <section class="section countdown-section" id="countdown">
+        <div class="countdown-card glass-card">
+          <div class="clock-shell">
+            <div class="clock-face">
+              <div class="clock-number" id="countdown-number">18</div>
+            </div>
+          </div>
+          <p class="countdown-text">
+            18 years ago...<br />
+            the universe became more beautiful.
+          </p>
+        </div>
+      </section>
+
+      <section class="section letter-section" id="letter">
+        <div class="section-heading">
+          <p class="eyebrow">A letter from my heart</p>
+          <h3>Open this little universe I made for you.</h3>
+        </div>
+        <div class="envelope-shell">
+          <div class="envelope" id="envelope">
+            <div class="envelope-flap"></div>
+            <div class="letter-paper">
+              <p id="letter-text"></p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section gallery-section">
+        <div class="section-heading">
+          <p class="eyebrow">Treasured memories</p>
+          <h3>Moments that float like constellations.</h3>
+        </div>
+        <div class="gallery-grid">
+          <article class="gallery-card glass-card" data-title="First midnight call" data-caption="The night the stars felt closer.">
+            <div class="card-glow"></div>
+            <h4>First Midnight Call</h4>
+            <p>When the world quieted and your voice felt like home.</p>
+          </article>
+          <article class="gallery-card glass-card" data-title="Your laugh in the rain" data-caption="A memory I replay whenever I miss you.">
+            <div class="card-glow"></div>
+            <h4>Your Laugh in the Rain</h4>
+            <p>Soft, bright, and impossible to forget.</p>
+          </article>
+          <article class="gallery-card glass-card" data-title="Our future promise" data-caption="A dream written in moonlight.">
+            <div class="card-glow"></div>
+            <h4>Our Future Promise</h4>
+            <p>Every day, I imagine us holding the same sky.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section love-section">
+        <div class="section-heading">
+          <p class="eyebrow">Why I love you</p>
+          <h3>Because you are magic, kindness, and wonder.</h3>
+        </div>
+        <div class="heart-grid">
+          <button class="heart-card" data-message="Your smile turns ordinary moments into gold.">Your Smile</button>
+          <button class="heart-card" data-message="Your kindness makes every room warmer.">Your Kindness</button>
+          <button class="heart-card" data-message="Your laugh feels like sunlight breaking through clouds.">Your Laugh</button>
+          <button class="heart-card" data-message="Your patience makes my heart feel safe.">Your Patience</button>
+          <button class="heart-card" data-message="Your dreams are brave and breathtaking.">Your Dreams</button>
+          <button class="heart-card" data-message="Your beautiful soul shines through every season.">Your Beautiful Soul</button>
+        </div>
+      </section>
+
+      <section class="section reasons-section">
+        <div class="section-heading">
+          <p class="eyebrow">18 reasons you are amazing</p>
+          <h3>Eighteen little miracles that make you unforgettable.</h3>
+        </div>
+        <div class="reasons-grid">
+          <article class="reason-card glass-card">1. Your elegance feels timeless.</article>
+          <article class="reason-card glass-card">2. Your warmth is impossible to miss.</article>
+          <article class="reason-card glass-card">3. Your heart is pure and generous.</article>
+          <article class="reason-card glass-card">4. Your courage inspires me daily.</article>
+          <article class="reason-card glass-card">5. Your eyes hold the softest stars.</article>
+          <article class="reason-card glass-card">6. Your voice can calm any storm.</article>
+          <article class="reason-card glass-card">7. Your kindness is a light I trust.</article>
+          <article class="reason-card glass-card">8. Your joy is contagious and radiant.</article>
+          <article class="reason-card glass-card">9. Your dreams are bold and beautiful.</article>
+          <article class="reason-card glass-card">10. Your grace makes the world gentler.</article>
+          <article class="reason-card glass-card">11. Your loyalty is rare and precious.</article>
+          <article class="reason-card glass-card">12. Your spirit feels like a sunrise.</article>
+          <article class="reason-card glass-card">13. Your strength is quiet and powerful.</article>
+          <article class="reason-card glass-card">14. Your tenderness makes love feel sacred.</article>
+          <article class="reason-card glass-card">15. Your presence makes distance feel smaller.</article>
+          <article class="reason-card glass-card">16. Your imagination makes life more magical.</article>
+          <article class="reason-card glass-card">17. Your soul is luminous and unforgettable.</article>
+          <article class="reason-card glass-card">18. You are my favorite dream, my favorite home.</article>
+        </div>
+      </section>
+
+      <section class="section wish-section">
+        <div class="section-heading">
+          <p class="eyebrow">Wish upon a star</p>
+          <h3>Make a wish for the most beautiful year yet.</h3>
+        </div>
+        <button class="wish-star" id="wish-star" aria-label="Make a wish">✦</button>
+        <p class="wish-caption">Click the glowing star.</p>
+      </section>
+
+      <section class="section distance-section">
+        <div class="section-heading">
+          <p class="eyebrow">Across the miles</p>
+          <h3>Distance only measures miles... never love.</h3>
+        </div>
+        <div class="earth-scene">
+          <div id="earth-canvas"></div>
+          <div class="location-a"></div>
+          <div class="location-b"></div>
+          <div class="beam"></div>
+        </div>
+      </section>
+
+      <section class="section cake-section">
+        <div class="section-heading">
+          <p class="eyebrow">A little celebration</p>
+          <h3>For your sweetest 18th.</h3>
+        </div>
+        <div class="cake-scene">
+          <div class="cake" id="cake">
+            <div class="cake-tier tier-three"></div>
+            <div class="cake-tier tier-two"></div>
+            <div class="cake-tier tier-one"></div>
+            <div class="candle candle-1"></div>
+            <div class="candle candle-2"></div>
+            <div class="candle candle-3"></div>
+            <div class="candle candle-4"></div>
+            <div class="candle candle-5"></div>
+            <div class="candle candle-6"></div>
+            <div class="candle candle-7"></div>
+            <div class="candle candle-8"></div>
+          </div>
+          <p class="cake-caption">Click the candles and let the celebration bloom.</p>
+        </div>
+      </section>
+
+      <section class="section final-section">
+        <div class="final-heart"></div>
+        <div class="final-copy">
+          <h3>Happy 18th Birthday, My Love.</h3>
+          <p>One day, this distance will disappear.</p>
+          <p>Until then, every heartbeat belongs to you.</p>
+          <p>I love you more than every star in every galaxy.</p>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" id="gallery-modal" aria-hidden="true">
+      <button class="modal-close" id="modal-close">✕</button>
+      <div class="modal-card glass-card">
+        <h4 id="modal-title"></h4>
+        <p id="modal-caption"></p>
+      </div>
+    </div>
+
+    <div class="toast" id="toast">A little wish has been sent into the stars.</div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
